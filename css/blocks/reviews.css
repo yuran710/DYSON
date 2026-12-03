@@ -1,0 +1,121 @@
+.reviews__title {
+  margin-bottom: 16px;
+}
+
+.reviews__count {
+  color: var(--accent-color);
+}
+
+/* ── шапка: рейтинг + кнопка ── */
+.reviews__summary {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  margin-bottom: 32px;
+}
+
+.rating__value {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.rating__stars,
+.review__stars {
+  display: flex;
+  gap: 4px;
+  color: var(--main-color);
+}
+
+.star {
+  fill: currentColor;
+}
+
+.reviews__write {
+  padding: 12px 24px;
+  border: 1px solid var(--main-color);
+  font-size: 14px;
+  transition:
+    color var(--transition-time),
+    border-color var(--transition-time);
+}
+
+@media (any-hover: hover) {
+  .reviews__write:hover {
+    color: var(--accent-color);
+    border-color: var(--accent-color);
+  }
+}
+
+/* ── список отзывов: линии-разделители ── */
+.reviews__list {
+  border-top: 1px solid #d9d9d9;
+  margin-bottom: 40px;
+}
+
+.review {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr) auto;
+  gap: 24px;
+  padding-block: 24px;
+  border-bottom: 1px solid #d9d9d9;
+}
+
+.review__name {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.review__title {
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.review__text {
+  margin-bottom: 16px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #555;
+}
+
+.review__photos {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.review__photos img {
+  width: 72px;
+  height: 56px;
+  object-fit: cover;
+}
+
+.review__photos-link {
+  font-size: 12px;
+  color: var(--accent-color);
+  text-decoration: underline;
+}
+
+.review__date {
+  font-size: 12px;
+  color: #9a9a9a;
+}
+
+/* ── адаптив ── */
+@media (width <= 640px) {
+  .review {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .review__date {
+    order: -1; /* дата сверху, как обычно в мобилках */
+  }
+
+  .reviews__summary {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+}

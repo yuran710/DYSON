@@ -1,0 +1,111 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: var(--layer-2);
+  background: var(--main-color);
+  color: var(--white-color);
+  padding: 7px 0;
+}
+
+.header--fixed {
+  box-shadow: var(--shadow-glow);
+}
+
+.header__container {
+  display: grid;
+  grid-template-columns: auto auto 1fr auto;
+  align-items: center;
+  gap: 20px;
+}
+
+.header__burger {
+  justify-self: start;
+}
+
+.header__logo {
+  justify-self: start;
+}
+
+/* меню по центру свободной зоны между лого и корзиной */
+.header__menu {
+  justify-self: center;
+}
+
+.menu__list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 30px;
+}
+
+.menu__link {
+  font-size: 14px;
+  color: var(--white-color);
+  transition: color var(--transition-time);
+}
+
+@media (any-hover: hover) {
+  .menu__link:hover {
+    color: var(--accent-color);
+  }
+}
+
+.header__cart {
+  position: relative;
+  display: inline-flex;
+  justify-self: end;
+  color: var(--white-color);
+}
+
+.header__cart-icon {
+  stroke: var(--white-color);
+  transition: stroke var(--transition-time);
+}
+
+@media (any-hover: hover) {
+  .header__cart:hover .header__cart-icon {
+    stroke: var(--accent-color);
+  }
+}
+
+.header__cart-count {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  min-width: 16px;
+  height: 16px;
+  padding: 0 4px;
+  border-radius: 8px;
+  background: var(--accent-color);
+  color: var(--white-color);
+  font-size: 10px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* бургер: иконки меню/крестика */
+.burger {
+  display: inline-flex;
+  color: var(--white-color);
+}
+
+.burger__icon-cross {
+  display: none;
+}
+
+.burger--open .burger__icon-menu {
+  display: none;
+}
+
+.burger--open .burger__icon-cross {
+  display: block;
+}
+
+/* планшет и ниже — меню уезжает в drawer */
+@media (width <= 1024px) {
+  .header__menu {
+    display: none;
+  }
+}

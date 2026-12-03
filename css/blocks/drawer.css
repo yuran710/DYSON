@@ -1,0 +1,63 @@
+.drawer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: var(--layer-1);
+  width: min(320px, 85vw);
+  height: 100dvh;
+  padding: 140px 24px 24px;
+  overflow-y: auto;
+  background: var(--main-color);
+  color: var(--white-color);
+  translate: -100% 0;
+  visibility: hidden;
+  transition:
+    translate var(--transition-time),
+    visibility 0s var(--transition-time);
+}
+
+.drawer--open {
+  translate: 0 0;
+  visibility: visible;
+  transition: translate var(--transition-time);
+}
+
+.drawer__title {
+  margin-bottom: 16px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  opacity: 0.6;
+}
+
+.drawer__list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.drawer__link {
+  color: var(--white-color);
+  font-size: 16px;
+  transition: color var(--transition-time);
+}
+
+@media (any-hover: hover) {
+  .drawer__link:hover {
+    color: var(--accent-color);
+  }
+}
+
+/* инфо-ссылки только на планшете/мобилке */
+.drawer__extra {
+  display: none;
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid rgb(255 255 255 / 0.15);
+}
+
+@media (width <= 1024px) {
+  .drawer__extra {
+    display: block;
+  }
+}

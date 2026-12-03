@@ -1,0 +1,111 @@
+.expert {
+  overflow: clip;
+  background-color: var(--bg-color);
+}
+
+.expert__inner {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 20px;
+  align-items: center;
+}
+
+.expert__title {
+  margin-bottom: 40px;
+}
+
+.expert__content {
+  position: sticky;
+  z-index: var(--layer-1);
+}
+
+.expert__text {
+  max-width: 670px;
+  margin-bottom: 16px;
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+@media (width <= 1024px) {
+  .expert__text {
+    font-weight: 300;
+    font-size: 12px;
+  }
+}
+
+.extra-block {
+  margin-bottom: 40px;
+}
+
+.expert__extra-title {
+  font-family: var(--second-family);
+  margin-bottom: 20px;
+}
+
+.extra-block:nth-child(1) .expert__extra-title {
+  font-size: 26px;
+}
+.extra-block:nth-child(2) .expert__extra-title {
+  font-size: 22px;
+}
+.extra-block:nth-child(3) .expert__extra-title {
+  font-size: 20px;
+}
+.extra-block:nth-child(4) .expert__extra-title {
+  font-size: 16px;
+}
+.extra-block:nth-child(5) .expert__extra-title {
+  font-size: 14px;
+}
+
+.expert__text-planshet {
+  font-size: 12px;
+}
+
+.expert__text:last-child {
+  margin-bottom: 0;
+}
+
+/* запасной текст на десктопе скрыт */
+.expert__extra {
+  display: none;
+}
+
+.expert__img {
+  position: absolute;
+  right: calc(min(40px, max(0px, (100vw - 1360px) / 2)) * -1);
+  /* прилипание к низу СЕКЦИИ, компенсируем паддинг .section */
+  bottom: calc(var(--section-padding) * -1);
+}
+
+.expert__img img {
+  display: block;
+  width: clamp(480px, 48.6vw, 700px);
+  height: clamp(480px, 48.6vw, 700px);
+  object-fit: cover;
+  object-position: right top;
+}
+
+/* ── планшет и мобилка: картинка уходит, текст приходит ── */
+@media (width <= 1280px) {
+  .expert__content {
+    max-width: 560px;
+  }
+}
+
+@media (width <= 1024px) {
+  .expert__inner {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .expert__img {
+    display: none;
+  }
+
+  .expert__extra {
+    display: block;
+    order: -1; /* в макете доп. текст идёт выше заголовка */
+  }
+}

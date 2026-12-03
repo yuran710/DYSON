@@ -1,0 +1,286 @@
+.offers {
+  background-color: var(--bg-color);
+}
+
+.offers__title {
+  font-family: var(--second-family);
+  margin-bottom: 50px;
+  font-size: clamp(24px, 2vw + 10px, 46px);
+  font-weight: 600;
+}
+
+.offers__count {
+  color: var(--accent-color);
+}
+
+/* ── теги и «показать ещё» ── */
+.offers__top {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 50px;
+}
+
+.offers__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.tag {
+  display: inline-block;
+  padding: 6px 14px;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  font-size: 18px;
+  color: var(--main-color);
+  transition:
+    color var(--transition-time),
+    border-color var(--transition-time);
+}
+
+@media (any-hover: hover) {
+  .tag:hover {
+    color: var(--accent-color);
+  }
+}
+
+.offers__more {
+  margin-left: auto;
+  font-size: 12px;
+  color: var(--accent-color);
+  text-decoration: underline;
+}
+
+/* ── сортировка ── */
+.offers__sort {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 48px;
+}
+
+.sort {
+  appearance: none;
+  padding: 8px 32px 8px 12px;
+  border: 1px solid var(--accent-color);
+  border-radius: 4px;
+  font-size: 18px;
+  font-family: inherit;
+  color: var(--main-color);
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%23111' fill='none'/%3E%3C/svg%3E")
+    no-repeat right 10px center / 10px 6px;
+  cursor: pointer;
+}
+
+/* ── слайдер ── */
+.offers__slider {
+  overflow: hidden;
+  padding: 16px 16px 28px; /* место для теней внутри обрезки */
+  margin: -16px -16px -28px;
+}
+
+.offers__track {
+  display: flex;
+  gap: 24px;
+  transition: translate 0.4s ease;
+}
+
+.offers__slide {
+  flex: 0 0 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  align-content: start;
+}
+
+/* ── карточка товара ── */
+.product {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 16px;
+  background: var(--white-color);
+  box-shadow: 0 8px 24px rgb(0 0 0 / 0.06);
+}
+
+.product__img {
+  width: 100%;
+  height: 260px;
+  object-fit: contain;
+  margin-bottom: 16px;
+}
+
+.product__title {
+  margin-bottom: 16px;
+  font-size: 24px;
+  font-weight: 300;
+  line-height: 1.4;
+}
+
+.product__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+  margin-bottom: 12px;
+}
+
+.product__stock {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--success-color);
+}
+
+.product__stock::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #57a757;
+}
+
+.product__sale {
+  padding: 10px 20px;
+  border-radius: 4px;
+  background: var(--accent-color);
+  color: var(--white-color);
+  font-size: 24px;
+}
+
+.product__prices {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+
+.product__price {
+  font-family: var(--second-family);
+  font-size: 42px;
+}
+
+.product__price-old {
+  font-family: var(--second-family);
+  margin-left: auto;
+  font-size: 24px;
+  color: var(--main-glow-color);
+  text-decoration: line-through;
+}
+
+/* ── степпер + корзина, встык до краёв ── */
+.product__actions {
+  display: flex;
+  margin-inline: -16px;
+  margin-bottom: -16px;
+}
+
+.stepper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  gap: clamp(12px, 22%, 50px);
+  flex: 1;
+  height: 44px;
+  border: 1px solid #d9d9d9;
+  background: var(--white-color);
+}
+
+.stepper__btn {
+  width: 36px;
+  height: 100%;
+  font-size: 24px;
+  transition: color var(--transition-time);
+}
+
+@media (any-hover: hover) {
+  .stepper__btn:hover {
+    color: var(--accent-color);
+  }
+}
+
+.stepper__value {
+  width: 32px;
+  text-align: center;
+  font-size: 24px;
+}
+
+.product__cart {
+  flex: 1;
+  height: 44px;
+  background: var(--main-color);
+  color: var(--white-color);
+  font-size: 18px;
+  transition: background-color var(--transition-time);
+}
+
+@media (any-hover: hover) {
+  .product__cart:hover {
+    background-color: var(--accent-color);
+  }
+}
+
+/* ── пагинация ── */
+.offers__pager {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 130px;
+}
+
+.pager__btn {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid currentColor;
+  color: var(--main-color);
+  transition: opacity var(--transition-time);
+}
+
+@media (any-hover: hover) {
+  .pager__btn:hover {
+    color: var(--accent-color);
+  }
+}
+
+.pager__btn svg {
+  rotate: 180deg;
+}
+
+.pager__btn--next svg {
+  rotate: 0deg;
+}
+
+.pager__btn:disabled {
+  color: var(--main-glow-color);
+  pointer-events: none;
+}
+
+.pager__text {
+  font-size: 14px;
+}
+
+/* ── адаптив ── */
+@media (width <= 1024px) {
+  .offers__slide {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (width <= 640px) {
+  .offers__slide {
+    grid-template-columns: 1fr;
+  }
+
+  .offers__top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .offers__more {
+    margin-left: 0;
+  }
+}
