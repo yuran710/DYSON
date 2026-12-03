@@ -1,0 +1,1312 @@
+<!doctype html>
+<html class="page" lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" type="image/x-icon" href="./icons/logo.svg">
+  <link rel="stylesheet" href="./css/index.css">
+  <script src="./js/index.js" type="module"></script>
+  <title>Dyson</title>
+</head>
+
+<body class="page__body">
+  <header class="header">
+    <div class="container header__container">
+      <button
+        class="header__burger burger"
+        type="button"
+        aria-label="Открыть меню"
+        aria-expanded="false"
+        aria-controls="drawer">
+        <svg width="50" height="50">
+          <use
+            class="burger__icon-menu"
+            href="./icons/sprite.svg#burger"></use>
+          <use
+            class="burger__icon-cross"
+            href="./icons/sprite.svg#cross"></use>
+        </svg>
+      </button>
+
+      <a class="header__logo" href="#" aria-label="Dyson — на главную">
+        <img class="logo" src="./icons/logo.svg" width="183" height="77" alt="Dyson">
+      </a>
+
+      <nav class="menu header__menu" aria-label="Главное меню">
+        <ul class="menu__list">
+          <li class="menu__item"><a class="menu__link" href="#">О нас</a></li>
+          <li class="menu__item">
+            <a class="menu__link" href="#">Доставка и оплата</a>
+          </li>
+          <li class="menu__item">
+            <a class="menu__link" href="#">Регистрация продукта</a>
+          </li>
+          <li class="menu__item">
+            <a class="menu__link" href="#">Сервис</a>
+          </li>
+          <li class="menu__item">
+            <a class="menu__link" href="#">Сертификаты и лицензии</a>
+          </li>
+        </ul>
+      </nav>
+
+      <a class="header__cart" href="#" aria-label="Корзина">
+        <svg class="header__cart-icon" width="26" height="26">
+          <use href="./icons/sprite.svg#cart"></use>
+        </svg>
+        <span class="header__cart-count" hidden>0</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Выезжающая панель: каталог (+ инфо-ссылки на мобилке) -->
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <nav class="drawer__catalog" aria-label="Каталог">
+      <p class="drawer__title">Каталог</p>
+      <ul class="drawer__list">
+        <li class="drawer__item">
+          <a class="drawer__link" href="#">Фены</a>
+        </li>
+        <li class="drawer__item">
+          <a class="drawer__link" href="#">Стайлеры</a>
+        </li>
+        <li class="drawer__item">
+          <a class="drawer__link" href="#">Выпрямители</a>
+        </li>
+        <li class="drawer__item">
+          <a class="drawer__link" href="#">Пылесосы</a>
+        </li>
+        <li class="drawer__item">
+          <a class="drawer__link" href="#">Очистители воздуха</a>
+        </li>
+        <li class="drawer__item">
+          <a class="drawer__link" href="#">Аксессуары</a>
+        </li>
+      </ul>
+    </nav>
+
+    <nav class="drawer__extra" aria-label="Дополнительное меню">
+      <ul class="drawer__list">
+        <li class="drawer__item">
+          <a class="drawer__link" href="#">О нас</a>
+        </li>
+        <li class="drawer__item">
+          <a class="drawer__link" href="#">Доставка и оплата</a>
+        </li>
+        <li class="drawer__item">
+          <a class="drawer__link" href="#">Регистрация продукта</a>
+        </li>
+        <li class="drawer__item">
+          <a class="drawer__link" href="#">Сервис</a>
+        </li>
+        <li class="drawer__item">
+          <a class="drawer__link" href="#">Сертификаты и лицензии</a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+
+  <main class="main">
+    <section class="hero">
+      <div class="container hero__container">
+        <div class="hero__title-inner">
+          <h1 class="hero__title">Уникальные технологии для ухода за волосами</h1>
+          <p class="hero__text">Идеальная укладка для всех типов волос вместе с Dyson</p>
+          <button class="hero__button" type="button">Подробнее</button>
+        </div>
+        <div class="hero__img-inner" aria-hidden="true">
+          <picture>
+            <source srcset="./images/hero-img.webp" type="image/webp">
+            <img src="./images/hero-img.png" alt="">
+          </picture>
+        </div>
+      </div>
+    </section>
+    <section class="catalog section">
+      <div class="container">
+        <h2 class="visually-hidden">Каталог</h2>
+
+        <ul class="catalog__list">
+          <li class="catalog__item">
+            <a class="card" href="#">
+              <picture>
+                <source srcset="./images/promo-1.webp" type="image/webp">
+                <img class="card__img" src="./images/promo-1.jpg" alt="Акции">
+              </picture>
+              <div class="card__footer">
+                <h3 class="card__title">Акции</h3>
+                <span class="card__more">
+                  Подробнее
+                  <svg class="card__arrow" width="24" height="24" aria-hidden="true">
+                    <use href="./icons/sprite.svg#arrow"></use>
+                  </svg>
+                </span>
+              </div>
+            </a>
+          </li>
+          <li class="catalog__item">
+            <a class="card" href="#">
+              <picture>
+                <source srcset="./images/promo-2.webp" type="image/webp">
+                <img class="card__img" src="./images/promo-2.jpg" alt="Фены">
+              </picture>
+              <div class="card__footer">
+                <h3 class="card__title">Фены</h3>
+                <span class="card__more">
+                  Подробнее
+                  <svg class="card__arrow" width="24" height="24" aria-hidden="true">
+                    <use href="./icons/sprite.svg#arrow"></use>
+                  </svg>
+                </span>
+              </div>
+            </a>
+          </li>
+          <li class="catalog__item">
+            <a class="card" href="#">
+              <picture>
+                <source srcset="./images/promo-3.webp" type="image/webp">
+                <img class="card__img" src="./images/promo-3.jpg" alt="Стайлеры">
+              </picture>
+              <div class="card__footer">
+                <h3 class="card__title">Стайлеры</h3>
+                <span class="card__more">
+                  Подробнее
+                  <svg class="card__arrow" width="24" height="24" aria-hidden="true">
+                    <use href="./icons/sprite.svg#arrow"></use>
+                  </svg>
+                </span>
+              </div>
+            </a>
+          </li>
+          <li class="catalog__item">
+            <a class="card" href="#">
+              <picture>
+                <source srcset="./images/promo-4.webp" type="image/webp">
+                <img class="card__img" src="./images/promo-4.jpg" alt="Выпрямители">
+              </picture>
+              <div class="card__footer">
+                <h3 class="card__title">Выпрямители</h3>
+                <span class="card__more">
+                  Подробнее
+                  <svg class="card__arrow" width="24" height="24" aria-hidden="true">
+                    <use href="./icons/sprite.svg#arrow"></use>
+                  </svg>
+                </span>
+              </div>
+            </a>
+          </li>
+          <li class="catalog__item">
+            <a class="card" href="#">
+              <picture>
+                <source srcset="./images/promo-4.webp" type="image/webp">
+                <img class="card__img" src="./images/promo-4.jpg" alt="Выпрямители">
+              </picture>
+              <div class="card__footer">
+                <h3 class="card__title">Выпрямители</h3>
+                <span class="card__more">
+                  Подробнее
+                  <svg class="card__arrow" width="24" height="24" aria-hidden="true">
+                    <use href="./icons/sprite.svg#arrow"></use>
+                  </svg>
+                </span>
+              </div>
+            </a>
+          </li>
+          <li class="catalog__item">
+            <a class="card" href="#">
+              <picture>
+                <source srcset="./images/promo-3.webp" type="image/webp">
+                <img class="card__img" src="./images/promo-3.jpg" alt="Стайлеры">
+              </picture>
+              <div class="card__footer">
+                <h3 class="card__title">Стайлеры</h3>
+                <span class="card__more">
+                  Подробнее
+                  <svg class="card__arrow" width="24" height="24" aria-hidden="true">
+                    <use href="./icons/sprite.svg#arrow"></use>
+                  </svg>
+                </span>
+              </div>
+            </a>
+          </li>
+          <li class="catalog__item">
+            <a class="card" href="#">
+              <picture>
+                <source srcset="./images/promo-2.webp" type="image/webp">
+                <img class="card__img" src="./images/promo-2.jpg" alt="Фены">
+              </picture>
+              <div class="card__footer">
+                <h3 class="card__title">Фены</h3>
+                <span class="card__more">
+                  Подробнее
+                  <svg class="card__arrow" width="24" height="24" aria-hidden="true">
+                    <use href="./icons/sprite.svg#arrow"></use>
+                  </svg>
+                </span>
+              </div>
+            </a>
+          </li>
+          <li class="catalog__item">
+            <a class="card" href="#">
+              <picture>
+                <source srcset="./images/promo-1.webp" type="image/webp">
+                <img class="card__img" src="./images/promo-1.jpg" alt="Акции">
+              </picture>
+              <div class="card__footer">
+                <h3 class="card__title">Акции</h3>
+                <span class="card__more">
+                  Подробнее
+                  <svg class="card__arrow" width="24" height="24" aria-hidden="true">
+                    <use href="./icons/sprite.svg#arrow"></use>
+                  </svg>
+                </span>
+              </div>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="expert section">
+      <div class="container expert__inner">
+        <!-- основной текст -->
+        <div class="expert__content">
+          <h2 class="expert__title title">Мнение экспертов о технике Dyson</h2>
+          <p class="expert__text ">Сегодня многие стилисты и салоны красоты в своей работе используют технику от Dyson.
+          </p>
+          <p class="expert__text">Несмотря на высокую стоимость, техника Dyson помогает экономить. Мастера тратят меньше
+            времени на сушку и укладку волос, благодаря чему успевают обслужить большее количество клиентов. Также
+            устройства от Dyson потребляют значительно меньше электроэнергии, не теряя свою мощность.</p>
+          <p class="expert__text">Фены Dyson универсальны. Они подходят для сушки разных типов волос. Насадки из
+            комплекта помогают создавать укладки на любой вкус. Функциональность девайсов отмечают не меньше, чем их
+            уникальный дизайн.</p>
+          <p class="expert__text">Звезды столицы отмечают, что техника Dyson для ухода за волосами идеально подходит для
+            длительной работы за счет своей эргономичности. А за счет бесшумного инновационного мотора использование
+            устройств стало максимально комфортным.</p>
+        </div>
+
+        <!-- текст только для планшета/мобилки -->
+        <div class="expert__extra">
+          <div class="extra-block">
+            <h3 class="expert__extra-title">Базовый вектор развития</h3>
+            <p class="expert__text expert__text-planshet">Фены Dyson универсальны. Они подходят для сушки разных типов
+              волос. Насадки из
+              комплекта помогают создавать укладки на любой вкус. Функциональность девайсов отмечают не меньше, чем их
+              уникальный дизайн.</p>
+          </div>
+          <div class="extra-block">
+            <h3 class="expert__extra-title">Базовый вектор развития</h3>
+            <p class="expert__text expert__text-planshet">Фены Dyson универсальны. Они подходят для сушки разных типов
+              волос. Насадки из
+              комплекта помогают создавать укладки на любой вкус. Функциональность девайсов отмечают не меньше, чем их
+              уникальный дизайн.</p>
+          </div>
+          <div class="extra-block">
+            <h3 class="expert__extra-title">Базовый вектор развития</h3>
+            <p class="expert__text expert__text-planshet">Фены Dyson универсальны. Они подходят для сушки разных типов
+              волос. Насадки из
+              комплекта помогают создавать укладки на любой вкус. Функциональность девайсов отмечают не меньше, чем их
+              уникальный дизайн.</p>
+          </div>
+          <div class="extra-block">
+            <h3 class="expert__extra-title">Базовый вектор развития</h3>
+            <p class="expert__text expert__text-planshet">Фены Dyson универсальны. Они подходят для сушки разных типов
+              волос. Насадки из
+              комплекта помогают создавать укладки на любой вкус. Функциональность девайсов отмечают не меньше, чем их
+              уникальный дизайн.</p>
+          </div>
+          <div class="extra-block">
+            <h3 class="expert__extra-title">Базовый вектор развития</h3>
+            <p class="expert__text expert__text-planshet">Фены Dyson универсальны. Они подходят для сушки разных типов
+              волос. Насадки из
+              комплекта помогают создавать укладки на любой вкус. Функциональность девайсов отмечают не меньше, чем их
+              уникальный дизайн.</p>
+          </div>
+          <!-- остальные повторы по макету -->
+        </div>
+
+
+        <!-- картинка только для десктопа -->
+        <div class="expert__img" aria-hidden="true">
+          <picture>
+            <source srcset="./images/expert-img.webp" type="image/webp">
+            <img src="./images/expert-img.jpg" alt="">
+          </picture>
+        </div>
+      </div>
+    </section>
+    <section class="why section">
+      <div class="container">
+        <h2 class="why__title title">Почему выбирают нас</h2>
+        <ul class="why__list">
+          <li class="why__item">
+            <svg class="why__icon" width="48" height="48" aria-hidden="true">
+              <use href="./icons/why-sprite.svg#cart-big"></use>
+            </svg>
+            <h3 class="why__subtitle">Широкий ассортимент</h3>
+            <p class="why__text">Большой выбор техники и аксессуаров</p>
+          </li>
+          <li class="why__item">
+            <svg class="why__icon" width="48" height="48" aria-hidden="true">
+              <use href="./icons/why-sprite.svg#delivery"></use>
+            </svg>
+            <h3 class="why__subtitle">Быстрая доставка</h3>
+            <p class="why__text">По Москве — 2-3 часа; По России — 2-4 дня</p>
+          </li>
+          <li class="why__item">
+            <svg class="why__icon" width="48" height="48" aria-hidden="true">
+              <use href="./icons/why-sprite.svg#offer"></use>
+            </svg>
+            <h3 class="why__subtitle">Специальное предложение</h3>
+            <p class="why__text">Только для клиентовнашего сайта</p>
+          </li>
+          <li class="why__item">
+            <svg class="why__icon" width="48" height="48" aria-hidden="true">
+              <use href="./icons/why-sprite.svg#guarantee"></use>
+            </svg>
+            <h3 class="why__subtitle">Гарантия производителя</h3>
+            <p class="why__text">Гарантия 2 годана устройства и аксессуары</p>
+          </li>
+          <li class="why__item">
+            <svg class="why__icon" width="48" height="48" aria-hidden="true">
+              <use href="./icons/why-sprite.svg#payment"></use>
+            </svg>
+            <h3 class="why__subtitle">Безопасная оплата</h3>
+            <p class="why__text">Оплата после получения товара</p>
+          </li>
+          <li class="why__item">
+            <svg class="why__icon" width="48" height="48" aria-hidden="true">
+              <use href="./icons/why-sprite.svg#consultation"></use>
+            </svg>
+            <h3 class="why__subtitle">Бесплатная консультация</h3>
+            <p class="why__text">В любом удобном для вас формате, 7 дней в неделю</p>
+          </li>
+          <!-- ещё 5 -->
+        </ul>
+      </div>
+    </section>
+    <section class="offers section">
+      <div class="container">
+        <h2 class="offers__title">Спецпредложения <span class="offers__count">18</span></h2>
+
+        <div class="offers__top">
+          <ul class="offers__tags">
+            <li class="offers__tag-item"><a class="tag" href="#">dyson стайлер для длинных волос</a></li>
+            <li class="offers__tag-item"><a class="tag" href="#">dyson стайлер красный</a></li>
+            <li class="offers__tag-item"><a class="tag" href="#">dyson hs01 airwrap complete</a></li>
+            <li class="offers__tag-item"><a class="tag" href="#">фен щетка дайсон</a></li>
+          </ul>
+          <button class="offers__more" type="button">Показать еще</button>
+        </div>
+
+        <div class="offers__sort">
+          <label class="visually-hidden" for="sort">Сортировка</label>
+          <select class="sort" id="sort">
+            <option>Сначала популярные</option>
+            <option>Сначала дешевле</option>
+            <option>Сначала дороже</option>
+          </select>
+        </div>
+
+        <div class="offers__slider">
+          <div class="offers__track">
+
+            <!-- ── слайд 1 ── -->
+            <ul class="offers__slide">
+              <li class="offers__item">
+                <article class="product">
+                  <picture>
+                    <source srcset="./images/offers-cart-img-1.webp">
+                    <img class="product__img" src="./images/offers-cart-img-1.jpg"
+                      alt="Фен Dyson Supersonic HD07 синий медный с 5 насадками в чехле и расческами">
+                  </picture>
+                  <h3 class="product__title">Фен Dyson Supersonic HD07 синий медный с 5 насадками в чехле и расческами
+                  </h3>
+                  <div class="product__meta">
+                    <span class="product__stock">В наличии</span>
+                    <span class="product__sale">-15%</span>
+                  </div>
+                  <div class="product__prices">
+                    <span class="product__price">59 990₽</span>
+                    <span class="product__price-old">69 990 ₽</span>
+                  </div>
+                  <div class="product__actions">
+                    <div class="stepper">
+                      <button class="stepper__btn" type="button" aria-label="Уменьшить количество">−</button>
+                      <span class="stepper__value">1</span>
+                      <button class="stepper__btn" type="button" aria-label="Увеличить количество">+</button>
+                    </div>
+                    <button class="product__cart" type="button">В корзину</button>
+                  </div>
+                </article>
+              </li>
+
+              <li class="offers__item">
+                <article class="product">
+                  <picture>
+                    <source srcset="./images/offers-cart-img-2.webp">
+                    <img class="product__img" src="./images/offers-cart-img-2.jpg"
+                      alt="Фен Dyson Supersonic HD07 с 5 насадками и подставкой">
+                  </picture>
+                  <h3 class="product__title">Фен Dyson Supersonic HD07 с 5 насадками и подставкой</h3>
+                  <div class="product__meta">
+                    <span class="product__stock">В наличии</span>
+                    <span class="product__sale">-15%</span>
+                  </div>
+                  <div class="product__prices">
+                    <span class="product__price">47 990₽</span>
+                    <span class="product__price-old">51 990 ₽</span>
+                  </div>
+                  <div class="product__actions">
+                    <div class="stepper">
+                      <button class="stepper__btn" type="button" aria-label="Уменьшить количество">−</button>
+                      <span class="stepper__value">1</span>
+                      <button class="stepper__btn" type="button" aria-label="Увеличить количество">+</button>
+                    </div>
+                    <button class="product__cart" type="button">В корзину</button>
+                  </div>
+                </article>
+              </li>
+
+              <li class="offers__item">
+                <article class="product">
+                  <picture>
+                    <source srcset="./images/offers-cart-img-3.webp">
+                    <img class="product__img" src="./images/offers-cart-img-3.jpg"
+                      alt="Фен Dyson Supersonic 4 насадки HD03 с чехлом для хранения цвет сирень">
+                  </picture>
+                  <h3 class="product__title">Фен Dyson Supersonic 4 насадки HD03 с чехлом для хранения цвет сирень</h3>
+                  <div class="product__meta">
+                    <span class="product__stock">В наличии</span>
+                    <span class="product__sale">-15%</span>
+                  </div>
+                  <div class="product__prices">
+                    <span class="product__price">46 990₽</span>
+                    <span class="product__price-old">51 990 ₽</span>
+                  </div>
+                  <div class="product__actions">
+                    <div class="stepper">
+                      <button class="stepper__btn" type="button" aria-label="Уменьшить количество">−</button>
+                      <span class="stepper__value">1</span>
+                      <button class="stepper__btn" type="button" aria-label="Увеличить количество">+</button>
+                    </div>
+                    <button class="product__cart" type="button">В корзину</button>
+                  </div>
+                </article>
+              </li>
+
+              <li class="offers__item">
+                <article class="product">
+                  <picture>
+                    <source srcset="./images/offers-cart-img-1.webp">
+                    <img class="product__img" src="./images/offers-cart-img-1.jpg"
+                      alt="Фен Dyson Supersonic HD07 синий медный с 5 насадками в чехле и расческами">
+                  </picture>
+                  <h3 class="product__title">Фен Dyson Supersonic HD07 синий медный с 5 насадками в чехле и расческами
+                  </h3>
+                  <div class="product__meta">
+                    <span class="product__stock">В наличии</span>
+                    <span class="product__sale">-15%</span>
+                  </div>
+                  <div class="product__prices">
+                    <span class="product__price">59 990₽</span>
+                    <span class="product__price-old">69 990 ₽</span>
+                  </div>
+                  <div class="product__actions">
+                    <div class="stepper">
+                      <button class="stepper__btn" type="button" aria-label="Уменьшить количество">−</button>
+                      <span class="stepper__value">1</span>
+                      <button class="stepper__btn" type="button" aria-label="Увеличить количество">+</button>
+                    </div>
+                    <button class="product__cart" type="button">В корзину</button>
+                  </div>
+                </article>
+              </li>
+
+              <li class="offers__item">
+                <article class="product">
+                  <picture>
+                    <source srcset="./images/offers-cart-img-2.webp">
+                    <img class="product__img" src="./images/offers-cart-img-2.jpg"
+                      alt="Фен Dyson Supersonic HD07 с 5 насадками и подставкой">
+                  </picture>
+                  <h3 class="product__title">Фен Dyson Supersonic HD07 с 5 насадками и подставкой</h3>
+                  <div class="product__meta">
+                    <span class="product__stock">В наличии</span>
+                    <span class="product__sale">-15%</span>
+                  </div>
+                  <div class="product__prices">
+                    <span class="product__price">47 990₽</span>
+                    <span class="product__price-old">51 990 ₽</span>
+                  </div>
+                  <div class="product__actions">
+                    <div class="stepper">
+                      <button class="stepper__btn" type="button" aria-label="Уменьшить количество">−</button>
+                      <span class="stepper__value">1</span>
+                      <button class="stepper__btn" type="button" aria-label="Увеличить количество">+</button>
+                    </div>
+                    <button class="product__cart" type="button">В корзину</button>
+                  </div>
+                </article>
+              </li>
+
+              <li class="offers__item">
+                <article class="product">
+                  <picture>
+                    <source srcset="./images/offers-cart-img-3.webp">
+                    <img class="product__img" src="./images/offers-cart-img-3.jpg"
+                      alt="Фен Dyson Supersonic 4 насадки HD03 с чехлом для хранения цвет сирень">
+                  </picture>
+                  <h3 class="product__title">Фен Dyson Supersonic 4 насадки HD03 с чехлом для хранения цвет сирень</h3>
+                  <div class="product__meta">
+                    <span class="product__stock">В наличии</span>
+                    <span class="product__sale">-15%</span>
+                  </div>
+                  <div class="product__prices">
+                    <span class="product__price">46 990₽</span>
+                    <span class="product__price-old">51 990 ₽</span>
+                  </div>
+                  <div class="product__actions">
+                    <div class="stepper">
+                      <button class="stepper__btn" type="button" aria-label="Уменьшить количество">−</button>
+                      <span class="stepper__value">1</span>
+                      <button class="stepper__btn" type="button" aria-label="Увеличить количество">+</button>
+                    </div>
+                    <button class="product__cart" type="button">В корзину</button>
+                  </div>
+                </article>
+              </li>
+            </ul>
+
+            <!-- ── слайд 2 ── -->
+            <ul class="offers__slide">
+              <li class="offers__item">
+                <article class="product">
+                  <picture>
+                    <source srcset="./images/offers-cart-img-1.webp">
+                    <img class="product__img" src="./images/offers-cart-img-1.jpg"
+                      alt="Фен Dyson Supersonic HD07 синий медный с 5 насадками в чехле и расческами">
+                  </picture>
+                  <h3 class="product__title">Фен Dyson Supersonic HD07 синий медный с 5 насадками в чехле и расческами
+                  </h3>
+                  <div class="product__meta">
+                    <span class="product__stock">В наличии</span>
+                    <span class="product__sale">-15%</span>
+                  </div>
+                  <div class="product__prices">
+                    <span class="product__price">59 990₽</span>
+                    <span class="product__price-old">69 990 ₽</span>
+                  </div>
+                  <div class="product__actions">
+                    <div class="stepper">
+                      <button class="stepper__btn" type="button" aria-label="Уменьшить количество">−</button>
+                      <span class="stepper__value">1</span>
+                      <button class="stepper__btn" type="button" aria-label="Увеличить количество">+</button>
+                    </div>
+                    <button class="product__cart" type="button">В корзину</button>
+                  </div>
+                </article>
+              </li>
+
+              <li class="offers__item">
+                <article class="product">
+                  <picture>
+                    <source srcset="./images/offers-cart-img-2.webp">
+                    <img class="product__img" src="./images/offers-cart-img-2.jpg"
+                      alt="Фен Dyson Supersonic HD07 с 5 насадками и подставкой">
+                  </picture>
+                  <h3 class="product__title">Фен Dyson Supersonic HD07 с 5 насадками и подставкой</h3>
+                  <div class="product__meta">
+                    <span class="product__stock">В наличии</span>
+                    <span class="product__sale">-15%</span>
+                  </div>
+                  <div class="product__prices">
+                    <span class="product__price">47 990₽</span>
+                    <span class="product__price-old">51 990 ₽</span>
+                  </div>
+                  <div class="product__actions">
+                    <div class="stepper">
+                      <button class="stepper__btn" type="button" aria-label="Уменьшить количество">−</button>
+                      <span class="stepper__value">1</span>
+                      <button class="stepper__btn" type="button" aria-label="Увеличить количество">+</button>
+                    </div>
+                    <button class="product__cart" type="button">В корзину</button>
+                  </div>
+                </article>
+              </li>
+
+              <li class="offers__item">
+                <article class="product">
+                  <picture>
+                    <source srcset="./images/offers-cart-img-3.webp">
+                    <img class="product__img" src="./images/offers-cart-img-3.jpg"
+                      alt="Фен Dyson Supersonic 4 насадки HD03 с чехлом для хранения цвет сирень">
+                  </picture>
+                  <h3 class="product__title">Фен Dyson Supersonic 4 насадки HD03 с чехлом для хранения цвет сирень</h3>
+                  <div class="product__meta">
+                    <span class="product__stock">В наличии</span>
+                    <span class="product__sale">-15%</span>
+                  </div>
+                  <div class="product__prices">
+                    <span class="product__price">46 990₽</span>
+                    <span class="product__price-old">51 990 ₽</span>
+                  </div>
+                  <div class="product__actions">
+                    <div class="stepper">
+                      <button class="stepper__btn" type="button" aria-label="Уменьшить количество">−</button>
+                      <span class="stepper__value">1</span>
+                      <button class="stepper__btn" type="button" aria-label="Увеличить количество">+</button>
+                    </div>
+                    <button class="product__cart" type="button">В корзину</button>
+                  </div>
+                </article>
+              </li>
+
+              <li class="offers__item">
+                <article class="product">
+                  <picture>
+                    <source srcset="./images/offers-cart-img-1.webp">
+                    <img class="product__img" src="./images/offers-cart-img-1.jpg"
+                      alt="Фен Dyson Supersonic HD07 синий медный с 5 насадками в чехле и расческами">
+                  </picture>
+                  <h3 class="product__title">Фен Dyson Supersonic HD07 синий медный с 5 насадками в чехле и расческами
+                  </h3>
+                  <div class="product__meta">
+                    <span class="product__stock">В наличии</span>
+                    <span class="product__sale">-15%</span>
+                  </div>
+                  <div class="product__prices">
+                    <span class="product__price">59 990₽</span>
+                    <span class="product__price-old">69 990 ₽</span>
+                  </div>
+                  <div class="product__actions">
+                    <div class="stepper">
+                      <button class="stepper__btn" type="button" aria-label="Уменьшить количество">−</button>
+                      <span class="stepper__value">1</span>
+                      <button class="stepper__btn" type="button" aria-label="Увеличить количество">+</button>
+                    </div>
+                    <button class="product__cart" type="button">В корзину</button>
+                  </div>
+                </article>
+              </li>
+
+              <li class="offers__item">
+                <article class="product">
+                  <picture>
+                    <source srcset="./images/offers-cart-img-2.webp">
+                    <img class="product__img" src="./images/offers-cart-img-2.jpg"
+                      alt="Фен Dyson Supersonic HD07 с 5 насадками и подставкой">
+                  </picture>
+                  <h3 class="product__title">Фен Dyson Supersonic HD07 с 5 насадками и подставкой</h3>
+                  <div class="product__meta">
+                    <span class="product__stock">В наличии</span>
+                    <span class="product__sale">-15%</span>
+                  </div>
+                  <div class="product__prices">
+                    <span class="product__price">47 990₽</span>
+                    <span class="product__price-old">51 990 ₽</span>
+                  </div>
+                  <div class="product__actions">
+                    <div class="stepper">
+                      <button class="stepper__btn" type="button" aria-label="Уменьшить количество">−</button>
+                      <span class="stepper__value">1</span>
+                      <button class="stepper__btn" type="button" aria-label="Увеличить количество">+</button>
+                    </div>
+                    <button class="product__cart" type="button">В корзину</button>
+                  </div>
+                </article>
+              </li>
+
+              <li class="offers__item">
+                <article class="product">
+                  <picture>
+                    <source srcset="./images/offers-cart-img-3.webp">
+                    <img class="product__img" src="./images/offers-cart-img-3.jpg"
+                      alt="Фен Dyson Supersonic 4 насадки HD03 с чехлом для хранения цвет сирень">
+                  </picture>
+                  <h3 class="product__title">Фен Dyson Supersonic 4 насадки HD03 с чехлом для хранения цвет сирень</h3>
+                  <div class="product__meta">
+                    <span class="product__stock">В наличии</span>
+                    <span class="product__sale">-15%</span>
+                  </div>
+                  <div class="product__prices">
+                    <span class="product__price">46 990₽</span>
+                    <span class="product__price-old">51 990 ₽</span>
+                  </div>
+                  <div class="product__actions">
+                    <div class="stepper">
+                      <button class="stepper__btn" type="button" aria-label="Уменьшить количество">−</button>
+                      <span class="stepper__value">1</span>
+                      <button class="stepper__btn" type="button" aria-label="Увеличить количество">+</button>
+                    </div>
+                    <button class="product__cart" type="button">В корзину</button>
+                  </div>
+                </article>
+              </li>
+            </ul>
+
+            <!-- ── слайд 3 ── -->
+            <ul class="offers__slide">
+              <li class="offers__item">
+                <article class="product">
+                  <picture>
+                    <source srcset="./images/offers-cart-img-1.webp">
+                    <img class="product__img" src="./images/offers-cart-img-1.jpg"
+                      alt="Фен Dyson Supersonic HD07 синий медный с 5 насадками в чехле и расческами">
+                  </picture>
+                  <h3 class="product__title">Фен Dyson Supersonic HD07 синий медный с 5 насадками в чехле и расческами
+                  </h3>
+                  <div class="product__meta">
+                    <span class="product__stock">В наличии</span>
+                    <span class="product__sale">-15%</span>
+                  </div>
+                  <div class="product__prices">
+                    <span class="product__price">59 990₽</span>
+                    <span class="product__price-old">69 990 ₽</span>
+                  </div>
+                  <div class="product__actions">
+                    <div class="stepper">
+                      <button class="stepper__btn" type="button" aria-label="Уменьшить количество">−</button>
+                      <span class="stepper__value">1</span>
+                      <button class="stepper__btn" type="button" aria-label="Увеличить количество">+</button>
+                    </div>
+                    <button class="product__cart" type="button">В корзину</button>
+                  </div>
+                </article>
+              </li>
+
+              <li class="offers__item">
+                <article class="product">
+                  <picture>
+                    <source srcset="./images/offers-cart-img-2.webp">
+                    <img class="product__img" src="./images/offers-cart-img-2.jpg"
+                      alt="Фен Dyson Supersonic HD07 с 5 насадками и подставкой">
+                  </picture>
+                  <h3 class="product__title">Фен Dyson Supersonic HD07 с 5 насадками и подставкой</h3>
+                  <div class="product__meta">
+                    <span class="product__stock">В наличии</span>
+                    <span class="product__sale">-15%</span>
+                  </div>
+                  <div class="product__prices">
+                    <span class="product__price">47 990₽</span>
+                    <span class="product__price-old">51 990 ₽</span>
+                  </div>
+                  <div class="product__actions">
+                    <div class="stepper">
+                      <button class="stepper__btn" type="button" aria-label="Уменьшить количество">−</button>
+                      <span class="stepper__value">1</span>
+                      <button class="stepper__btn" type="button" aria-label="Увеличить количество">+</button>
+                    </div>
+                    <button class="product__cart" type="button">В корзину</button>
+                  </div>
+                </article>
+              </li>
+
+              <li class="offers__item">
+                <article class="product">
+                  <picture>
+                    <source srcset="./images/offers-cart-img-3.webp">
+                    <img class="product__img" src="./images/offers-cart-img-3.jpg"
+                      alt="Фен Dyson Supersonic 4 насадки HD03 с чехлом для хранения цвет сирень">
+                  </picture>
+                  <h3 class="product__title">Фен Dyson Supersonic 4 насадки HD03 с чехлом для хранения цвет сирень</h3>
+                  <div class="product__meta">
+                    <span class="product__stock">В наличии</span>
+                    <span class="product__sale">-15%</span>
+                  </div>
+                  <div class="product__prices">
+                    <span class="product__price">46 990₽</span>
+                    <span class="product__price-old">51 990 ₽</span>
+                  </div>
+                  <div class="product__actions">
+                    <div class="stepper">
+                      <button class="stepper__btn" type="button" aria-label="Уменьшить количество">−</button>
+                      <span class="stepper__value">1</span>
+                      <button class="stepper__btn" type="button" aria-label="Увеличить количество">+</button>
+                    </div>
+                    <button class="product__cart" type="button">В корзину</button>
+                  </div>
+                </article>
+              </li>
+
+              <li class="offers__item">
+                <article class="product">
+                  <picture>
+                    <source srcset="./images/offers-cart-img-1.webp">
+                    <img class="product__img" src="./images/offers-cart-img-1.jpg"
+                      alt="Фен Dyson Supersonic HD07 синий медный с 5 насадками в чехле и расческами">
+                  </picture>
+                  <h3 class="product__title">Фен Dyson Supersonic HD07 синий медный с 5 насадками в чехле и расческами
+                  </h3>
+                  <div class="product__meta">
+                    <span class="product__stock">В наличии</span>
+                    <span class="product__sale">-15%</span>
+                  </div>
+                  <div class="product__prices">
+                    <span class="product__price">59 990₽</span>
+                    <span class="product__price-old">69 990 ₽</span>
+                  </div>
+                  <div class="product__actions">
+                    <div class="stepper">
+                      <button class="stepper__btn" type="button" aria-label="Уменьшить количество">−</button>
+                      <span class="stepper__value">1</span>
+                      <button class="stepper__btn" type="button" aria-label="Увеличить количество">+</button>
+                    </div>
+                    <button class="product__cart" type="button">В корзину</button>
+                  </div>
+                </article>
+              </li>
+
+              <li class="offers__item">
+                <article class="product">
+                  <picture>
+                    <source srcset="./images/offers-cart-img-2.webp">
+                    <img class="product__img" src="./images/offers-cart-img-2.jpg"
+                      alt="Фен Dyson Supersonic HD07 с 5 насадками и подставкой">
+                  </picture>
+                  <h3 class="product__title">Фен Dyson Supersonic HD07 с 5 насадками и подставкой</h3>
+                  <div class="product__meta">
+                    <span class="product__stock">В наличии</span>
+                    <span class="product__sale">-15%</span>
+                  </div>
+                  <div class="product__prices">
+                    <span class="product__price">47 990₽</span>
+                    <span class="product__price-old">51 990 ₽</span>
+                  </div>
+                  <div class="product__actions">
+                    <div class="stepper">
+                      <button class="stepper__btn" type="button" aria-label="Уменьшить количество">−</button>
+                      <span class="stepper__value">1</span>
+                      <button class="stepper__btn" type="button" aria-label="Увеличить количество">+</button>
+                    </div>
+                    <button class="product__cart" type="button">В корзину</button>
+                  </div>
+                </article>
+              </li>
+
+              <li class="offers__item">
+                <article class="product">
+                  <picture>
+                    <source srcset="./images/offers-cart-img-3.webp">
+                    <img class="product__img" src="./images/offers-cart-img-3.jpg"
+                      alt="Фен Dyson Supersonic 4 насадки HD03 с чехлом для хранения цвет сирень">
+                  </picture>
+                  <h3 class="product__title">Фен Dyson Supersonic 4 насадки HD03 с чехлом для хранения цвет сирень</h3>
+                  <div class="product__meta">
+                    <span class="product__stock">В наличии</span>
+                    <span class="product__sale">-15%</span>
+                  </div>
+                  <div class="product__prices">
+                    <span class="product__price">46 990₽</span>
+                    <span class="product__price-old">51 990 ₽</span>
+                  </div>
+                  <div class="product__actions">
+                    <div class="stepper">
+                      <button class="stepper__btn" type="button" aria-label="Уменьшить количество">−</button>
+                      <span class="stepper__value">1</span>
+                      <button class="stepper__btn" type="button" aria-label="Увеличить количество">+</button>
+                    </div>
+                    <button class="product__cart" type="button">В корзину</button>
+                  </div>
+                </article>
+              </li>
+            </ul>
+
+          </div>
+        </div>
+
+        <div class="offers__pager">
+          <button class="pager__btn" type="button" data-dir="prev" aria-label="Предыдущая страница">
+            <svg width="20" height="20" aria-hidden="true">
+              <use href="./icons/sprite.svg#arrow"></use>
+            </svg>
+          </button>
+          <button class="pager__btn pager__btn--next" type="button" data-dir="next" aria-label="Следующая страница">
+            <svg width="20" height="20" aria-hidden="true">
+              <use href="./icons/sprite.svg#arrow"></use>
+            </svg>
+          </button>
+          <span class="pager__text">1 из 3</span>
+        </div>
+      </div>
+    </section>
+    <section class="reviews section">
+      <div class="container">
+        <h2 class="reviews__title title">Отзывы <span class="reviews__count">151</span></h2>
+
+        <div class="reviews__summary">
+          <div class="rating">
+            <span class="rating__value">5 / 5</span>
+            <div class="rating__stars" role="img" aria-label="Оценка 5 из 5">
+              <svg class="star" width="20" height="20">
+                <use href="./icons/sprite.svg#star"></use>
+              </svg>
+              <svg class="star" width="20" height="20">
+                <use href="./icons/sprite.svg#star"></use>
+              </svg>
+              <svg class="star" width="20" height="20">
+                <use href="./icons/sprite.svg#star"></use>
+              </svg>
+              <svg class="star" width="20" height="20">
+                <use href="./icons/sprite.svg#star"></use>
+              </svg>
+              <svg class="star" width="20" height="20">
+                <use href="./icons/sprite.svg#star"></use>
+              </svg>
+            </div>
+          </div>
+          <button class="reviews__write" type="button">Написать отзыв</button>
+        </div>
+
+        <ul class="reviews__list">
+          <li class="review">
+            <div class="review__author">
+              <span class="review__name">Ольга</span>
+              <div class="review__stars" role="img" aria-label="Оценка 5 из 5">
+                <svg class="star" width="20" height="20">
+                  <use href="./icons/sprite.svg#star"></use>
+                </svg>
+                <svg class="star" width="20" height="20">
+                  <use href="./icons/sprite.svg#star"></use>
+                </svg>
+                <svg class="star" width="20" height="20">
+                  <use href="./icons/sprite.svg#star"></use>
+                </svg>
+                <svg class="star" width="20" height="20">
+                  <use href="./icons/sprite.svg#star"></use>
+                </svg>
+                <svg class="star" width="20" height="20">
+                  <use href="./icons/sprite.svg#star"></use>
+                </svg>
+              </div>
+            </div>
+
+            <div class="review__body">
+              <h3 class="review__title">Это лучший фен!</h3>
+              <p class="review__text">Пользуюсь около месяца, хочу поделиться впечатлениями. Во-первых, фен очень
+                легкий, удобно лежит в руке, не скользит. Кнопка включения и выключения расположена удобно, а не где-то
+                сбоку. Мощность у фена хорошая, волосы сушит быстро</p>
+              <div class="review__photos">
+                <img src="./images/review-img.jpg" alt="Фото отзыва Ольги">
+                <img src="./images/review-img.jpg" alt="Фото отзыва Ольги">
+                <img src="./images/review-img.jpg" alt="Фото отзыва Ольги">
+              </div>
+              <a class="review__photos-link" href="#">Смотреть все фото</a>
+            </div>
+
+            <time class="review__date" datetime="2022-05-21">21/05/2022</time>
+          </li>
+
+          <li class="review">
+            <div class="review__author">
+              <span class="review__name">Татьяна</span>
+              <div class="review__stars">
+                <svg class="star" width="20" height="20">
+                  <use href="./icons/sprite.svg#star"></use>
+                </svg>
+                <svg class="star" width="20" height="20">
+                  <use href="./icons/sprite.svg#star"></use>
+                </svg>
+                <svg class="star" width="20" height="20">
+                  <use href="./icons/sprite.svg#star"></use>
+                </svg>
+                <svg class="star" width="20" height="20">
+                  <use href="./icons/sprite.svg#star"></use>
+                </svg>
+                <svg class="star" width="20" height="20">
+                  <use href="./icons/sprite.svg#star"></use>
+                </svg>
+              </div>
+            </div>
+            <div class="review__body">
+              <h3 class="review__title">Отличный фен</h3>
+              <p class="review__text">Фен очень понравился. Качественный, стильный, свою цену полностью оправдывает!</p>
+            </div>
+            <time class="review__date" datetime="2022-05-21">21/05/2022</time>
+          </li>
+
+          <li class="review">
+            <div class="review__author">
+              <span class="review__name">Виктор</span>
+              <div class="review__stars">
+                <svg class="star" width="20" height="20">
+                  <use href="./icons/sprite.svg#star"></use>
+                </svg>
+                <svg class="star" width="20" height="20">
+                  <use href="./icons/sprite.svg#star"></use>
+                </svg>
+                <svg class="star" width="20" height="20">
+                  <use href="./icons/sprite.svg#star"></use>
+                </svg>
+                <svg class="star" width="20" height="20">
+                  <use href="./icons/sprite.svg#star"></use>
+                </svg>
+                <svg class="star" width="20" height="20">
+                  <use href="./icons/sprite.svg#star"></use>
+                </svg>
+              </div>
+            </div>
+            <div class="review__body">
+              <h3 class="review__title">Быстро пришел</h3>
+              <p class="review__text">Фен очень понравился. Качественный, стильный, свою цену полностью оправдывает!</p>
+              <div class="review__photos">
+                <img src="./images/review-img.jpg" alt="Фото отзыва Виктора">
+              </div>
+              <a class="review__photos-link" href="#">Смотреть все фото</a>
+            </div>
+            <time class="review__date" datetime="2022-05-21">21/05/2022</time>
+          </li>
+        </ul>
+
+        <button class="reviews__more show-more" type="button">
+          Показать еще
+          <svg width="26" height="25" aria-hidden="true">
+            <use class="show-more__arrow" href="./icons/sprite.svg#arrow-diagonal"></use>
+          </svg>
+        </button>
+      </div>
+    </section>
+    <section class="faq section">
+      <div class="container">
+        <h2 class="faq__title title">FAQ — Часто задаваемые вопросы</h2>
+
+        <ul class="faq__list">
+          <li class="faq__item">
+            <details class="faq__details" open>
+              <summary class="faq__question">
+                Главное отличие фена Dyson в быстром и безопасном высушивании волос?
+                <svg class="faq__icon" width="38" height="38" aria-hidden="true">
+                  <use href="./icons/sprite.svg#plus"></use>
+                </svg>
+              </summary>
+              <p class="faq__answer">Главное отличие фена Dyson в быстром и безопасном высушивании волос. В рукоятку
+                встроен датчик температуры, благодаря которому она не поднимается выше 100 градусов. В комплекте 5
+                насадок, которые подходят для укладки и сушки на разных режимах. Есть практичный черный чехол,
+                предназначенный для аккуратной перевозки и хранения. Расчески можно использовать отдельно от девайса или
+                во время сушки с целью предотвратить запутывание.</p>
+            </details>
+          </li>
+          <li class="faq__item">
+            <details class="faq__details">
+              <summary class="faq__question">
+                В рукоятку встроен датчик температуры, благодаря которому она не поднимается выше 100 градусов?
+                <svg class="faq__icon" width="38" height="38" aria-hidden="true">
+                  <use href="./icons/sprite.svg#plus"></use>
+                </svg>
+              </summary>
+              <p class="faq__answer">Да, датчик контролирует температуру потока воздуха и защищает волосы от перегрева.
+              </p>
+            </details>
+          </li>
+          <li class="faq__item">
+            <details class="faq__details">
+              <summary class="faq__question">
+                Главное отличие фена Dyson в быстром и безопасном высушивании волос?
+                <svg class="faq__icon" width="38" height="38" aria-hidden="true">
+                  <use href="./icons/sprite.svg#plus"></use>
+                </svg>
+              </summary>
+              <p class="faq__answer">Да, датчик контролирует температуру потока воздуха и защищает волосы от перегрева.
+              </p>
+            </details>
+          </li>
+          <li class="faq__item">
+            <details class="faq__details">
+              <summary class="faq__question">
+                Главное отличие фена Dyson в быстром и безопасном высушивании волос?
+                <svg class="faq__icon" width="38" height="38" aria-hidden="true">
+                  <use href="./icons/sprite.svg#plus"></use>
+                </svg>
+              </summary>
+              <p class="faq__answer">Да, датчик контролирует температуру потока воздуха и защищает волосы от перегрева.
+              </p>
+            </details>
+          </li>
+          <li class="faq__item">
+            <details class="faq__details">
+              <summary class="faq__question">
+                В рукоятку встроен датчик температуры, благодаря которому она не поднимается выше 100 градусов?
+                <svg class="faq__icon" width="38" height="38" aria-hidden="true">
+                  <use href="./icons/sprite.svg#plus"></use>
+                </svg>
+              </summary>
+              <p class="faq__answer">Да, датчик контролирует температуру потока воздуха и защищает волосы от перегрева.
+              </p>
+            </details>
+          </li>
+          <li class="faq__item">
+            <details class="faq__details">
+              <summary class="faq__question">
+                Главное отличие фена Dyson в быстром и безопасном высушивании волос?
+                <svg class="faq__icon" width="38" height="38" aria-hidden="true">
+                  <use href="./icons/sprite.svg#plus"></use>
+                </svg>
+              </summary>
+              <p class="faq__answer">Да, датчик контролирует температуру потока воздуха и защищает волосы от перегрева.
+              </p>
+            </details>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="news section">
+      <div class="container">
+        <h2 class="news__title title">Новости</h2>
+
+        <ul class="news__list">
+          <li class="news__item">
+            <article class="news-card">
+              <picture>
+                <source srcset="./images/news-img.webp">
+                <img class="news-card__img" src="./images/news-img.jpg" alt="Стайлер и насадки Dyson на розовом фоне">
+              </picture>
+              <time class="news-card__date" datetime="2022-12-21">21 декабря 2022</time>
+              <h3 class="news-card__title">Есть ли безопасные выпрямители для волос</h3>
+              <p class="news-card__text">Добавьте объём и рельеф коротким волосам. Посмотрите, как создать мягкие,
+                легкие локоны и волны на коротких волосах и волосах средней длины.</p>
+              <a class="news-card__link" href="#">Читать далее</a>
+            </article>
+          </li>
+          <li class="news__item">
+            <article class="news-card">
+              <picture>
+                <source srcset="./images/news-img.webp">
+                <img class="news-card__img" src="./images/news-img.jpg" alt="Стайлер и насадки Dyson на розовом фоне">
+              </picture>
+              <time class="news-card__date" datetime="2022-12-21">21 декабря 2022</time>
+              <h3 class="news-card__title">Есть ли безопасные выпрямители для волос</h3>
+              <p class="news-card__text">Добавьте объём и рельеф коротким волосам. Посмотрите, как создать мягкие,
+                легкие локоны и волны на коротких волосах и волосах средней длины.</p>
+              <a class="news-card__link" href="#">Читать далее</a>
+            </article>
+          </li>
+          <li class="news__item">
+            <article class="news-card">
+              <picture>
+                <source srcset="./images/news-img.webp">
+                <img class="news-card__img" src="./images/news-img.jpg" alt="Стайлер и насадки Dyson на розовом фоне">
+              </picture>
+              <time class="news-card__date" datetime="2022-12-21">21 декабря 2022</time>
+              <h3 class="news-card__title">Есть ли безопасные выпрямители для волос</h3>
+              <p class="news-card__text">Добавьте объём и рельеф коротким волосам. Посмотрите, как создать мягкие,
+                легкие локоны и волны на коротких волосах и волосах средней длины.</p>
+              <a class="news-card__link" href="#">Читать далее</a>
+            </article>
+          </li>
+        </ul>
+
+        <button class="show-more" type="button">
+          Показать еще
+          <svg width="26" height="25" aria-hidden="true">
+            <use class="show-more__arrow" href="./icons/sprite.svg#arrow-diagonal"></use>
+          </svg>
+        </button>
+      </div>
+    </section>
+    <section class="contacts section">
+      <div class="container contacts__inner">
+
+        <div class="contacts__col">
+          <h2 class="contacts__title title">Свяжитесь с нами</h2>
+          <form class="contacts__form">
+            <label class="visually-hidden" for="contact-name">Ваше имя</label>
+            <input class="field" id="contact-name" name="name" type="text" placeholder="Ваше имя" required>
+
+            <label class="visually-hidden" for="contact-phone">Ваш номер телефона</label>
+            <input class="field" id="contact-phone" name="phone" type="tel" placeholder="Ваш номер телефона" required>
+
+            <button class="btn-dark" type="submit">Оставить заявку</button>
+          </form>
+        </div>
+
+        <div class="contacts__col">
+          <h2 class="contacts__title title">Подпишитесь на новости</h2>
+          <form class="contacts__form">
+            <label class="visually-hidden" for="subscribe-email">Ваш e-mail</label>
+            <input class="field" id="subscribe-email" name="email" type="email" placeholder="Ваш e-mail" required>
+
+            <button class="btn-dark" type="submit">Подписаться</button>
+
+            <label class="consent">
+              <input class="consent__box" type="checkbox" checked required>
+              <span class="consent__text">Я ознакомлен(а) с политикой конфиденциальности и согласен(а) с обработкой
+                персональных данных</span>
+            </label>
+          </form>
+        </div>
+
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a class="footer__logo" href="#" aria-label="Dyson — на главную">
+        <img class="logo" src="./icons/logo.svg" width="183" height="77" alt="">
+      </a>
+
+      <h3 class="footer__title">О компании</h3>
+      <div class="footer__cols">
+        <div class="footer__col">
+          <p class="footer__heading">Магазин</p>
+          <ul class="footer__list">
+            <li class="footer__item"><a class="footer__link" href="#">Фены Dyson Supersonic</a></li>
+            <li class="footer__item"><a class="footer__link" href="#">Стайлеры Dyson Airwrap</a></li>
+            <li class="footer__item"><a class="footer__link" href="#">Выпрямители Dyson Corrale</a></li>
+            <li class="footer__item"><a class="footer__link" href="#">Пылесосы</a></li>
+            <li class="footer__item"><a class="footer__link" href="#">Климатическая техника</a></li>
+            <li class="footer__item"><a class="footer__link" href="#">Освещение</a></li>
+            <li class="footer__item"><a class="footer__link" href="#">Аксессуары</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <p class="footer__heading">Общая информация</p>
+          <ul class="footer__list">
+            <li class="footer__item"><a class="footer__link" href="#">Новости</a></li>
+            <li class="footer__item"><a class="footer__link" href="#">Доставка</a></li>
+            <li class="footer__item"><a class="footer__link" href="#">Гарантия</a></li>
+            <li class="footer__item"><a class="footer__link" href="#">Оплата товара</a></li>
+            <li class="footer__item"><a class="footer__link" href="#">Свяжитесь с нами</a></li>
+            <li class="footer__item"><a class="footer__link" href="#">Политика конфиденциальности</a></li>
+            <li class="footer__item"><a class="footer__link" href="#">Договор оферты</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <p class="footer__heading">Акции</p>
+          <ul class="footer__list">
+            <li class="footer__item"><a class="footer__link" href="#">Подарочная коллекция</a></li>
+            <li class="footer__item"><a class="footer__link" href="#">Эксклюзивные предложения</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <p class="footer__heading">Отдел логистики:</p>
+          <a class="footer__phone" href="tel:+79998004554">+7 (999) 800-45-54</a>
+          <div class="footer__socials">
+            <a class="social" href="#" aria-label="Telegram">
+              <svg width="30" height="30">
+                <use href="./icons/sprite.svg#telegram"></use>
+              </svg>
+            </a>
+            <a class="social" href="#" aria-label="ВКонтакте">
+              <svg width="30" height="30">
+                <use href="./icons/sprite.svg#vk"></use>
+              </svg>
+            </a>
+            <a class="social" href="#" aria-label="YouTube">
+              <svg width="30" height="30">
+                <use href="./icons/sprite.svg#youtube"></use>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <p class="footer__copy">Интернет-магазин dysmarket.ru, 2026 © Все права защищены.</p>
+    </div>
+  </footer>
+
+</body>
+
+</html>
