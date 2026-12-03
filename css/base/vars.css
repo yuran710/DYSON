@@ -1,0 +1,46 @@
+:root {
+  /* font-family */
+  --font-family: 'Open Sans', sans-serif;
+  --second-family: 'Namu Pro', sans-serif;
+
+  /* colors */
+  --main-color: #111;
+  --secondary-color: #000;
+  --accent-color: #c5358c;
+  --white-color: #fff;
+  --bg-color: #f8f8f8;
+  --main-glow-color: #ababab;
+  --success-color: #68ae5c;
+
+  /* shadows */
+  --shadow-glow: 0 8px 24px rgb(0 0 0 / 0.08);
+
+  /* container */
+  --container-width: 1360px;
+  --container-pdding: 15px;
+
+  /* section */
+  --section-padding: 150px;
+
+  /* transitions */
+  --transition-time: 0.3s;
+
+  /* layers */
+  --layer-negative: -1;
+  --layer-0: 0;
+  --layer-1: 1;
+  --layer-2: 2;
+  --layer-3: 3;
+}
+
+@media (width <= 1024px) {
+  :root {
+    --section-padding: 80px;
+  }
+}
+
+@media (width <= 640px) {
+  :root {
+    --section-padding: 50px;
+  }
+}
