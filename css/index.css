@@ -1,0 +1,19 @@
+/* base */
+@import './base/normalize.css';
+@import './base/fonts.css';
+@import './base/globals.css';
+@import './base/vars.css';
+
+/* blocks */
+@import './blocks/header.css';
+@import './blocks/drawer.css';
+@import './blocks/hero.css';
+@import './blocks/catalog.css';
+@import './blocks/expert.css';
+@import './blocks/why.css';
+@import './blocks/offers.css';
+@import './blocks/reviews.css';
+@import './blocks/faq.css';
+@import './blocks/news.css';
+@import './blocks/contacts.css';
+@import './blocks/footer.css';
